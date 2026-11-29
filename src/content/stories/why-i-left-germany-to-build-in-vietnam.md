@@ -1,7 +1,7 @@
 ---
-title: Why I Left Germany to Build in Vietnam
+title: Why I Went Home to Vietnam
 slug: why-i-left-germany-to-build-in-vietnam
-summary: At 31, with a career in Berlin, I moved back to Ho Chi Minh City to build a company from three people. Here is why.
+summary: After years in Germany, I moved back to Ho Chi Minh City to be close to my parents. Here is what I built while I was there.
 published: true
 order: 10
 cover: /uploads/story-why-i-left-germany-to-build-in-vietnam-cover.webp
@@ -15,21 +15,17 @@ summaryItems:
   - question: What did I leave?
     answer: A CRO career at a fast-growing company in Berlin.
   - question: Why?
-    answer: To build something of my own that helps young Vietnamese people become global citizens.
+    answer: My parents are getting older and both have health issues. I wanted to be near them.
 ---
 
-After my Master's in Kassel and three years in CRO at audibene in Berlin, I had what many people would call a safe path. A good job, a growing field, a life in Germany.
+After my Master's in Kassel and three years in CRO at audibene in Berlin, I had a good job, a growing field and a life in Germany.
 
-Then the pandemic changed how I looked at time.
+Then the pandemic made the distance feel different. My parents are getting older, and both of them have health issues. Being thousands of kilometres away stopped feeling right.
 
-I kept asking myself the same question: what am I building that would not exist without me?
+So at 31, I moved back to Ho Chi Minh City to be close to them.
 
-The answer kept pointing home. Over the years, I had met many talented young Vietnamese people abroad. Some of their stories moved me to tears. I knew how much a good guide, the right preparation and one open door can change a life. I also knew how many young people at home never get that door.
-
-So at 31, I moved back to Ho Chi Minh City and started building a team at Clevermann from three people, to help young Vietnamese build careers in Germany and become global citizens.
-
-It was not a step down. It was a different kind of step up. In Berlin, I optimized one part of a very large machine. In Vietnam, I had to build the whole machine: marketing, sales, partnerships, people, cash flow. Everything I had learned about customer behavior suddenly had to work in the real world, every day, with real consequences.
+I did not want those years to be a pause. At Clevermann, which helps young Vietnamese people build careers in Germany, I took on the commercial side: marketing, sales and partnerships, starting from a team of three. In Berlin, I had optimized one part of a very large machine. In Vietnam, I had to make the whole commercial engine work, every day, with real consequences. Everything I had learned about customer behavior had to prove itself in the real world.
 
 Three years later, the team had grown past 20 people and signed contract value had doubled. More importantly, many families are now building their lives in Germany.
 
-**The lesson:** A career is not only about the next title. Sometimes the bravest move is choosing the place where your work matters most to you.
+**The lesson:** When family needs you, you go. And the years you spend close to home can still be the years you grow the most.

@@ -1,7 +1,7 @@
 ---
-title: Vì sao tôi rời Đức về Việt Nam lập nghiệp
+title: Vì sao tôi về Việt Nam
 slug: why-i-left-germany-to-build-in-vietnam
-summary: Năm 31 tuổi, đang có sự nghiệp ở Berlin, tôi trở về TP. Hồ Chí Minh để xây dựng một công ty từ ba người. Đây là lý do.
+summary: Sau nhiều năm ở Đức, tôi về TP. Hồ Chí Minh để được ở gần ba mẹ. Đây là những gì tôi đã xây dựng trong thời gian đó.
 published: true
 order: 10
 cover: /uploads/story-why-i-left-germany-to-build-in-vietnam-cover.webp
@@ -15,21 +15,17 @@ summaryItems:
   - question: Tôi đã để lại điều gì?
     answer: Sự nghiệp CRO tại một công ty tăng trưởng nhanh ở Berlin.
   - question: Vì sao?
-    answer: Để xây dựng điều gì đó của riêng mình, giúp người trẻ Việt Nam trở thành công dân toàn cầu.
+    answer: Ba mẹ tôi đã lớn tuổi và cả hai đều có bệnh. Tôi muốn được ở gần ba mẹ.
 ---
 
-Sau khi học thạc sĩ ở Kassel và ba năm làm CRO tại audibene ở Berlin, tôi có trong tay điều mà nhiều người gọi là một con đường an toàn. Công việc tốt, lĩnh vực đang phát triển, cuộc sống ổn định ở Đức.
+Sau khi học thạc sĩ ở Kassel và ba năm làm CRO tại audibene ở Berlin, tôi có công việc tốt, một lĩnh vực đang phát triển và cuộc sống ở Đức.
 
-Rồi đại dịch thay đổi cách tôi nhìn về thời gian.
+Rồi đại dịch khiến khoảng cách trở nên khác hẳn. Ba mẹ tôi đã lớn tuổi, cả hai đều có bệnh. Ở cách xa hàng nghìn cây số, tôi thấy không còn đúng nữa.
 
-Tôi cứ tự hỏi mãi một câu: mình đang xây dựng điều gì mà nếu không có mình thì nó sẽ không tồn tại?
+Vì vậy, năm 31 tuổi, tôi về TP. Hồ Chí Minh để được ở gần ba mẹ.
 
-Câu trả lời cứ hướng về quê nhà. Suốt những năm qua, tôi đã gặp nhiều bạn trẻ Việt Nam tài năng ở nước ngoài. Có những câu chuyện khiến tôi rơi nước mắt. Tôi biết một người dẫn đường tốt, sự chuẩn bị đúng cách và một cánh cửa mở có thể thay đổi cả cuộc đời. Tôi cũng biết có bao nhiêu bạn trẻ ở quê nhà chưa bao giờ có được cánh cửa ấy.
+Tôi không muốn những năm đó là quãng dừng lại. Ở Clevermann, nơi giúp người trẻ Việt Nam lập nghiệp tại Đức, tôi phụ trách mảng kinh doanh: marketing, sales và đối tác, bắt đầu từ một team ba người. Ở Berlin, tôi tối ưu một phần của một cỗ máy rất lớn. Ở Việt Nam, tôi phải làm cho cả bộ máy kinh doanh chạy được, mỗi ngày, với hệ quả thật. Mọi điều tôi học về hành vi khách hàng phải chứng minh được ngoài đời thật.
 
-Vì vậy, năm 31 tuổi, tôi trở về TP. Hồ Chí Minh và bắt đầu xây dựng team tại Clevermann từ ba người, để giúp người trẻ Việt Nam lập nghiệp ở Đức và trở thành công dân toàn cầu.
+Ba năm sau, team đã vượt 20 người và giá trị hợp đồng ký kết tăng gấp đôi. Quan trọng hơn, nhiều gia đình giờ đang xây dựng cuộc sống tại Đức.
 
-Đó không phải một bước lùi. Đó là một kiểu tiến lên khác. Ở Berlin, tôi tối ưu một bộ phận trong một cỗ máy rất lớn. Ở Việt Nam, tôi phải xây cả cỗ máy: marketing, sales, đối tác, con người, dòng tiền. Mọi điều tôi đã học về hành vi khách hàng bỗng phải vận hành ngoài đời thật, mỗi ngày, với hệ quả thật.
-
-Ba năm sau, team đã vượt mốc 20 người và giá trị hợp đồng ký kết tăng gấp đôi. Quan trọng hơn, nhiều gia đình giờ đang xây dựng cuộc sống tại Đức.
-
-**Bài học:** Sự nghiệp không chỉ là chức danh tiếp theo. Đôi khi bước đi can đảm nhất là chọn nơi mà công việc của mình có ý nghĩa nhất với chính mình.
+**Bài học:** Khi gia đình cần mình, mình về. Và những năm ở gần nhà vẫn có thể là những năm mình lớn lên nhiều nhất.

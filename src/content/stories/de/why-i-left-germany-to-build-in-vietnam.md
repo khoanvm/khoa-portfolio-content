@@ -1,7 +1,7 @@
 ---
-title: Warum ich Deutschland verließ, um in Vietnam etwas aufzubauen
+title: Warum ich nach Vietnam zurückgekehrt bin
 slug: why-i-left-germany-to-build-in-vietnam
-summary: Mit 31 Jahren und einer Karriere in Berlin bin ich nach Ho-Chi-Minh-Stadt zurückgekehrt, um ein Unternehmen aufzubauen – angefangen mit drei Leuten. Hier erzähle ich, warum.
+summary: Nach Jahren in Deutschland bin ich nach Ho-Chi-Minh-Stadt zurückgegangen, um in der Nähe meiner Eltern zu sein. Hier erzähle ich, was ich in dieser Zeit aufgebaut habe.
 published: true
 order: 10
 cover: /uploads/story-why-i-left-germany-to-build-in-vietnam-cover.webp
@@ -15,25 +15,17 @@ summaryItems:
   - question: Was habe ich zurückgelassen?
     answer: Eine CRO-Karriere in einem schnell wachsenden Unternehmen in Berlin.
   - question: Warum?
-    answer: Um etwas Eigenes aufzubauen, das jungen Vietnamesinnen und Vietnamesen hilft, Weltbürger zu werden.
+    answer: Meine Eltern werden älter und haben beide gesundheitliche Probleme. Ich wollte in ihrer Nähe sein.
 ---
 
-Nach meinem Master in Kassel und drei Jahren im CRO bei audibene in Berlin hatte ich, was viele einen sicheren Weg nennen würden: einen guten Job, ein wachsendes Fachgebiet, ein Leben in Deutschland.
+Nach meinem Master in Kassel und drei Jahren im CRO bei audibene in Berlin hatte ich einen guten Job, ein wachsendes Fachgebiet und ein Leben in Deutschland.
 
-Dann veränderte die Pandemie meinen Blick auf die Zeit.
+Dann ließ die Pandemie die Entfernung anders wirken. Meine Eltern werden älter, und beide haben gesundheitliche Probleme. Tausende Kilometer entfernt zu sein, fühlte sich nicht mehr richtig an.
 
-Immer wieder stellte ich mir dieselbe Frage: Was baue ich auf, das es ohne mich nicht gäbe?
+Also bin ich mit 31 nach Ho-Chi-Minh-Stadt zurückgekehrt, um in ihrer Nähe zu sein.
 
-Die Antwort führte immer wieder nach Hause. Über die Jahre hatte ich im Ausland viele talentierte junge Vietnamesinnen und Vietnamesen kennengelernt. Manche ihrer Geschichten haben mich zu Tränen gerührt.
+Diese Jahre sollten keine Pause werden. Bei Clevermann, das jungen Menschen aus Vietnam hilft, sich eine Karriere in Deutschland aufzubauen, habe ich den kommerziellen Bereich übernommen: Marketing, Vertrieb und Partnerschaften, angefangen mit einem Team von drei Leuten. In Berlin hatte ich einen Teil einer sehr großen Maschine optimiert. In Vietnam musste ich den ganzen kommerziellen Motor zum Laufen bringen, jeden Tag, mit echten Konsequenzen. Alles, was ich über Kundenverhalten gelernt hatte, musste sich in der Praxis beweisen.
 
-Ich wusste, wie sehr eine gute Begleitung, die richtige Vorbereitung und eine einzige offene Tür ein Leben verändern können. Und ich wusste, wie vielen jungen Menschen zu Hause diese Tür nie offensteht.
+Drei Jahre später war das Team auf über 20 Personen gewachsen, und der Wert der unterschriebenen Verträge hatte sich verdoppelt. Noch wichtiger: Viele Familien bauen sich heute ein Leben in Deutschland auf.
 
-Also bin ich mit 31 nach Ho-Chi-Minh-Stadt zurückgekehrt und habe bei Clevermann ein Team aufgebaut, angefangen mit drei Leuten. Unser Ziel: jungen Vietnamesinnen und Vietnamesen zu helfen, eine Karriere in Deutschland aufzubauen und Weltbürger zu werden.
-
-Das war kein Rückschritt. Es war ein Schritt nach vorn, nur in eine andere Richtung. In Berlin habe ich einen Teil einer sehr großen Maschine optimiert. In Vietnam musste ich die ganze Maschine bauen: Marketing, Vertrieb, Partnerschaften, Personal, Cashflow.
-
-Alles, was ich über Kundenverhalten gelernt hatte, musste plötzlich in der echten Welt funktionieren – jeden Tag, mit echten Konsequenzen.
-
-Drei Jahre später war das Team auf mehr als 20 Personen gewachsen, und der Wert der unterschriebenen Verträge hatte sich verdoppelt. Wichtiger noch: Viele Familien bauen sich heute ein Leben in Deutschland auf.
-
-**Die Erkenntnis:** Bei einer Karriere geht es nicht nur um den nächsten Titel. Manchmal ist der mutigste Schritt, sich für den Ort zu entscheiden, an dem die eigene Arbeit einem selbst am meisten bedeutet.
+**Die Lektion:** Wenn die Familie einen braucht, geht man. Und die Jahre nah an zu Hause können trotzdem die Jahre sein, in denen man am meisten wächst.
