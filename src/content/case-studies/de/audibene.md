@@ -1,7 +1,7 @@
 ---
 title: "200+ Experimente, 11 Märkte, über 20 % Uplift in jedem davon"
 slug: audibene
-summary: Als CRO Manager bei audibene in Berlin habe ich mehr als 200 verhaltenswissenschaftlich fundierte A/B-Tests in 11 internationalen Märkten vorangetrieben, in jedem von mir betreuten Markt einen kumulierten Conversion-Uplift von über 20 % erzielt – mit Fokus auf Deutschland, Frankreich, Südkorea, Indien und Malaysia.
+summary: Als CRO Manager bei audibene in Berlin habe ich über 200 verhaltenswissenschaftliche A/B-Tests in 11 Märkten vorangetrieben, mit Fokus auf Deutschland, Frankreich, Südkorea, Indien und Malaysia, und in jedem betreuten Markt über 20 % kumulierten Conversion-Uplift erzielt.
 cover: /uploads/cs-audibene-cover.webp
 coverAlt: "Khoa mit dem audibene-Team, rund fünfundzwanzig Kolleginnen und Kollegen, in einem Innenhof in Berlin."
 seoTitle: 200+ Experimente, 11 Märkte, über 20 % Uplift — Case Study audibene
