@@ -272,7 +272,7 @@ about:
       href: /case-studies/
     - label: Câu chuyện
       href: /stories/
-  cvFile: /uploads/khoa-nguyen-cv-2026-11e.pdf
+  cvFile: /uploads/khoa-nguyen-cv-vn-2026-11.pdf
 caseStudies:
   label: DỰ ÁN TIÊU BIỂU
   heading: "Mỗi bài toán một khác. Một nguyên tắc: Hiểu, Test, Cải thiện."

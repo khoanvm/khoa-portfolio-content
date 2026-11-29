@@ -290,7 +290,7 @@ about:
       href: /case-studies/
     - label: Geschichten
       href: /stories/
-  cvFile: /uploads/khoa-nguyen-cv-2026-11e.pdf
+  cvFile: /uploads/khoa-nguyen-cv-de-2026-11.pdf
 caseStudies:
   label: Case Studies
   heading: "Verschiedene Herausforderungen. Ein Prinzip: verstehen, testen, verbessern."
