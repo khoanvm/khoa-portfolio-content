@@ -230,7 +230,8 @@ about:
   heading: From Experimentation to Business Leadership
   description: >-
     At audibene in Berlin, I drove more than 200 A/B experiments across 11
-    international markets and owned CRO for the Asian markets, delivering 20%+
+    international markets, focusing on Germany, France, South Korea, India and
+    Malaysia, delivering 20%+
     cumulative conversion uplift in every market I worked on.
 
 
@@ -272,7 +273,7 @@ about:
       href: /case-studies/
     - label: Stories
       href: /stories/
-  cvFile: /uploads/khoa-nguyen-cv-2026-11d.pdf
+  cvFile: /uploads/khoa-nguyen-cv-2026-11e.pdf
 caseStudies:
   label: CASE STUDIES
   heading: "Different Challenges. One Discipline: Understand, Test, Improve."

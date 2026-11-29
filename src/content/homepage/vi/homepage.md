@@ -228,7 +228,8 @@ about:
   heading: Từ thử nghiệm đến dẫn dắt kinh doanh
   description: >-
     Tại audibene ở Berlin, tôi chạy hơn 200 A/B test trên 11 thị trường quốc
-    tế và phụ trách CRO cho các thị trường châu Á, mang lại mức tăng chuyển đổi
+    tế, tập trung vào Đức, Pháp, Hàn Quốc, Ấn Độ và Malaysia, mang lại mức tăng
+    chuyển đổi
     cộng dồn 20%+ ở mọi thị trường tôi phụ trách.
 
 
@@ -271,7 +272,7 @@ about:
       href: /case-studies/
     - label: Câu chuyện
       href: /stories/
-  cvFile: /uploads/khoa-nguyen-cv-2026-11d.pdf
+  cvFile: /uploads/khoa-nguyen-cv-2026-11e.pdf
 caseStudies:
   label: DỰ ÁN TIÊU BIỂU
   heading: "Mỗi bài toán một khác. Một nguyên tắc: Hiểu, Test, Cải thiện."

@@ -1,7 +1,7 @@
 ---
 title: "200+ Experiments, 11 Markets, 20%+ Uplift in Every One"
 slug: audibene
-summary: As CRO Manager at audibene in Berlin, I drove more than 200 behavioral-science-led A/B tests across 11 international markets, delivered 20%+ cumulative conversion uplift in every market I worked on, and owned CRO for the Asian markets.
+summary: As CRO Manager at audibene in Berlin, I drove more than 200 behavioral-science-led A/B tests across 11 international markets, delivered 20%+ cumulative conversion uplift in every market I worked on, with Germany, France, South Korea, India and Malaysia as my focus markets.
 cover: /uploads/cs-audibene-cover.webp
 coverAlt: "Khoa with the audibene team, about twenty-five colleagues, in a courtyard in Berlin."
 seoTitle: 200+ Experiments, 11 Markets, 20%+ Uplift — audibene case study
@@ -17,9 +17,9 @@ metrics:
     text: "Drove **200+ A/B tests** across ad and landing-page journeys"
   - label: International markets
     value: '11'
-    detail: CRO owner for Asia
+    detail: focus on Germany, France and Asia
     trend: star
-    text: "Worked across **11 international markets**, owning CRO for Asia"
+    text: "Worked across **11 international markets**, with Germany, France and Asia as focus"
   - label: Cumulative conversion uplift
     value: 20%+
     detail: in every market worked on
@@ -51,7 +51,7 @@ gallery:
 
 audibene helps people with hearing loss find the right hearing aid. The journey usually starts with an ad and a short online questionnaire, and ends with a consultation. It is a sensitive decision: many customers have postponed it for years.
 
-I joined the central CRO team at headquarters in Berlin as an intern in 2019, became full-time six months later, and grew into the CRO Manager role, working across 11 international markets and owning CRO for the Asian markets: India, South Korea and Malaysia.
+I joined the central CRO team at headquarters in Berlin as an intern in 2019, became full-time six months later, and grew into the CRO Manager role, working across 11 international markets. My focus markets were Germany and France, plus India, South Korea and Malaysia, where I was the CRO owner.
 
 ## The approach: start from what does not change
 

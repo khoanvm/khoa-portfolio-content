@@ -1,7 +1,7 @@
 ---
 title: "200+ Experimente, 11 Märkte, über 20 % Uplift in jedem davon"
 slug: audibene
-summary: Als CRO Manager bei audibene in Berlin habe ich mehr als 200 verhaltenswissenschaftlich fundierte A/B-Tests in 11 internationalen Märkten vorangetrieben, in jedem von mir betreuten Markt einen kumulierten Conversion-Uplift von über 20 % erzielt und CRO für die asiatischen Märkte verantwortet.
+summary: Als CRO Manager bei audibene in Berlin habe ich mehr als 200 verhaltenswissenschaftlich fundierte A/B-Tests in 11 internationalen Märkten vorangetrieben, in jedem von mir betreuten Markt einen kumulierten Conversion-Uplift von über 20 % erzielt – mit Fokus auf Deutschland, Frankreich, Südkorea, Indien und Malaysia.
 cover: /uploads/cs-audibene-cover.webp
 coverAlt: "Khoa mit dem audibene-Team, rund fünfundzwanzig Kolleginnen und Kollegen, in einem Innenhof in Berlin."
 seoTitle: 200+ Experimente, 11 Märkte, über 20 % Uplift — Case Study audibene
@@ -17,9 +17,9 @@ metrics:
     text: "**Über 200 A/B-Tests** in Anzeigen- und Landingpage-Journeys verantwortet"
   - label: Internationale Märkte
     value: '11'
-    detail: CRO-Verantwortung für Asien
+    detail: Fokus auf Deutschland, Frankreich und Asien
     trend: star
-    text: "In **11 internationalen Märkten** tätig, mit CRO-Verantwortung für Asien"
+    text: "In **11 internationalen Märkten** tätig, mit Fokus auf Deutschland, Frankreich und Asien"
   - label: Kumulierter Conversion-Uplift
     value: 20%+
     detail: in jedem betreuten Markt
@@ -51,7 +51,7 @@ gallery:
 
 audibene hilft Menschen mit Hörverlust, das passende Hörgerät zu finden. Die Customer Journey beginnt meist mit einer Anzeige und einem kurzen Online-Fragebogen und endet mit einer Beratung. Es ist eine sensible Entscheidung: Viele Kunden haben sie jahrelang aufgeschoben.
 
-2019 kam ich als Praktikant ins zentrale CRO-Team in der Berliner Zentrale. Sechs Monate später wurde ich fest angestellt und wuchs in die Rolle des CRO Managers hinein. Ich arbeitete mit 11 internationalen Märkten und verantwortete CRO für die asiatischen Märkte: Indien, Südkorea und Malaysia.
+2019 kam ich als Praktikant ins zentrale CRO-Team in der Berliner Zentrale. Sechs Monate später wurde ich fest angestellt und wuchs in die Rolle des CRO Managers hinein. Ich arbeitete mit 11 internationalen Märkten. Meine Fokusmärkte waren Deutschland und Frankreich sowie Indien, Südkorea und Malaysia, für die ich die CRO-Verantwortung trug.
 
 ## Der Ansatz: bei dem anfangen, was sich nicht ändert
 

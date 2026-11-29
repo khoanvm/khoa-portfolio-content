@@ -243,7 +243,8 @@ about:
   heading: Vom Experiment zur Geschäftsverantwortung
   description: >-
     Bei audibene in Berlin habe ich mehr als 200 A/B-Tests in 11 internationalen
-    Märkten verantwortet und CRO für die asiatischen Märkte geleitet – mit einem
+    Märkten verantwortet, mit Fokus auf Deutschland, Frankreich, Südkorea, Indien
+    und Malaysia – mit einem
     kumulierten Conversion-Uplift von über 20 % in jedem Markt, den ich betreut
     habe.
 
@@ -289,7 +290,7 @@ about:
       href: /case-studies/
     - label: Geschichten
       href: /stories/
-  cvFile: /uploads/khoa-nguyen-cv-2026-11d.pdf
+  cvFile: /uploads/khoa-nguyen-cv-2026-11e.pdf
 caseStudies:
   label: Case Studies
   heading: "Verschiedene Herausforderungen. Ein Prinzip: verstehen, testen, verbessern."

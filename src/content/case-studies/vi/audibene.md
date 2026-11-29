@@ -1,7 +1,7 @@
 ---
 title: "200+ thử nghiệm, 11 thị trường, thị trường nào cũng tăng 20%+"
 slug: audibene
-summary: Với vai trò CRO Manager tại audibene ở Berlin, tôi dẫn dắt hơn 200 A/B test dựa trên khoa học hành vi trên 11 thị trường quốc tế, mang lại mức tăng chuyển đổi cộng dồn 20%+ ở mọi thị trường tôi phụ trách, đồng thời làm chủ mảng CRO cho các thị trường châu Á.
+summary: Với vai trò CRO Manager tại audibene ở Berlin, tôi dẫn dắt hơn 200 A/B test dựa trên khoa học hành vi trên 11 thị trường quốc tế, mang lại mức tăng chuyển đổi cộng dồn 20%+ ở mọi thị trường tôi phụ trách, tập trung vào Đức, Pháp, Hàn Quốc, Ấn Độ và Malaysia.
 cover: /uploads/cs-audibene-cover.webp
 coverAlt: "Khoa cùng team audibene, khoảng hai mươi lăm đồng nghiệp, trong một khoảng sân ở Berlin."
 seoTitle: 200+ thử nghiệm, 11 thị trường, tăng 20%+ — Case study audibene
@@ -17,9 +17,9 @@ metrics:
     text: "Dẫn dắt **hơn 200 A/B test** trên hành trình quảng cáo và landing page"
   - label: Thị trường quốc tế
     value: '11'
-    detail: phụ trách CRO cho châu Á
+    detail: tập trung Đức, Pháp và châu Á
     trend: star
-    text: "Làm việc với **11 thị trường quốc tế**, phụ trách CRO cho châu Á"
+    text: "Làm việc với **11 thị trường quốc tế**, tập trung Đức, Pháp và châu Á"
   - label: Mức tăng chuyển đổi cộng dồn
     value: 20%+
     detail: ở mọi thị trường phụ trách
@@ -51,7 +51,7 @@ gallery:
 
 audibene giúp người bị suy giảm thính lực tìm được máy trợ thính phù hợp. Hành trình thường bắt đầu từ một quảng cáo và một bảng câu hỏi ngắn trên mạng, rồi kết thúc bằng một buổi tư vấn. Đây là một quyết định nhạy cảm: nhiều khách hàng đã trì hoãn nó suốt nhiều năm.
 
-Tôi vào team CRO trung tâm tại trụ sở Berlin năm 2019 với vị trí thực tập sinh, sáu tháng sau thành nhân viên chính thức, rồi dần lên vai trò CRO Manager. Tôi làm việc trên 11 thị trường quốc tế và làm chủ mảng CRO cho các thị trường châu Á: Ấn Độ, Hàn Quốc và Malaysia.
+Tôi vào team CRO trung tâm tại trụ sở Berlin năm 2019 với vị trí thực tập sinh, sáu tháng sau thành nhân viên chính thức, rồi dần lên vai trò CRO Manager. Tôi làm việc trên 11 thị trường quốc tế. Thị trường trọng tâm của tôi là Đức và Pháp, cùng Ấn Độ, Hàn Quốc và Malaysia, nơi tôi làm chủ mảng CRO.
 
 ## Cách tiếp cận: bắt đầu từ những thứ không thay đổi
 
